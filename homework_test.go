@@ -190,6 +190,8 @@ func TestMerge(t *testing.T) {
 	}{
 		{"Example 1", [][]int{{1, 3}, {2, 6}, {8, 10}, {15, 18}}, [][]int{{1, 6}, {8, 10}, {15, 18}}},
 		{"Example 2", [][]int{{1, 4}, {4, 5}}, [][]int{{1, 5}}},
+		{"Example 3", [][]int{{1, 4}, {4, 5}, {3, 7}, {12, 14}}, [][]int{{1, 7}, {12, 14}}},
+		{"Example 4", [][]int{{1, 2}, {2, 3}, {3, 4}, {4, 5}, {3, 10}}, [][]int{{1, 10}}},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
